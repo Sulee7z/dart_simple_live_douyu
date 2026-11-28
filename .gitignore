@@ -1,0 +1,21 @@
+# build artifacts
+build/
+.dart_tool/
+.gradle/
+.cxx/
+ephemeral/
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+*.iml
+
+# vscode local
+simple_live_app/.vscode/settings.json
+simple_live_tv_app/.vscode/settings.json
+
+# macOS Spotlight Search index file
+*.DS_Store
